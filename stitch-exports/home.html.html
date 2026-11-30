@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond Bits (BNB) — Quantum Computing Club · REC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#000000',
+        'surface': '#050A14',
+        'on-surface': '#FFFFFF',
+        'on-surface-muted': '#C9D2E0',
+        'primary': '#1060CE',
+        'on-primary': '#FFFFFF',
+        'secondary': '#0F56C0',
+        'on-secondary': '#FFFFFF',
+        'accent': '#2391FE',
+        'outline': '#1060CE',
+        'outline-subtle': '#161C26',
+        'white': '#FFFFFF',
+        'black': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '96px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '800' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-background text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-md focus:left-md focus:z-50 focus:px-md focus:py-sm focus:bg-primary focus:text-on-primary focus:rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+      <span class="font-label text-label-lg" data-design-text-token="label-lg">Skip to main content</span>
+    </a>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-background border-b border-outline-subtle">
+      <div class="max-w-[1200px] mx-auto px-lg py-sm flex flex-col md:flex-row md:items-center md:justify-between gap-md">
+        <a href="#top" class="inline-flex items-center gap-md min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtM1wrDDohXh6HmfuDEJ9dNiejG84tXXyULCeHavnIF6VUHkgYo3i7HLP1RphsrE-W2BXJxIL6F3KUd7OqFWfZqaX6hh4l0UVVZOKz1oAaDj2h--hhJ0WtnNepNBEzBz6GFVJ5BxMF7eRCa1jB4x1X_ORFcGu3Yibi2IzWZfkAGtlUUpOxKpAEk8U-iahoFSLaMbrNXH9soM6zaCDlyMBJy0koOa1DWGiPnwUOOv_U3cMTXmh9UdBKA7k" alt="Beyond Bits (BNB) — Shape What&#39;s Next logo" class="h-[48px] md:h-[56px] lg:h-[72px] w-auto object-contain shrink-0">
+          <span class="font-label text-body-sm text-on-surface-muted border-l border-outline-subtle pl-md" data-design-text-token="body-sm">
+            Rajalakshmi Engineering College
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex flex-wrap items-center gap-xs md:gap-sm">
+          <a href="#top" aria-current="page" class="inline-flex items-center min-h-[44px] px-md text-on-surface border-b-2 border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent border-b-2 border-transparent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#vision-mission" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent border-b-2 border-transparent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Vision &amp; Mission</span>
+          </a>
+          <a href="#team" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent border-b-2 border-transparent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Team</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="flex-1">
+      <!-- Hero Section -->
+      <section class="bg-background border-b border-outline-subtle">
+        <div class="max-w-[1200px] mx-auto px-lg py-lg md:py-xl lg:py-2xl grid grid-cols-1 lg:grid-cols-12 gap-lg lg:gap-xl items-center">
+          <!-- Left: Plain Black Copy & Actions -->
+          <div class="lg:col-span-7 flex flex-col gap-md bg-background">
+            <p class="font-label text-label-sm uppercase text-accent" data-design-text-token="label-sm">
+              QUANTUM COMPUTING CLUB · REC
+            </p>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              What happens when we use the principles of quantum mechanics to process information?
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              How do qubits behave, and what can we learn by building and measuring a quantum circuit?
+            </p>
+            <div class="flex flex-wrap items-center gap-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="#about" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-lg py-sm rounded bg-primary text-on-primary border border-primary hover:bg-secondary hover:border-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">About the club</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#team" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[44px] px-lg py-sm rounded bg-background text-on-surface border border-outline hover:bg-surface hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Meet the team</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Static Quantum Circuit Banner on Black with Faint Dot Grid -->
+          <div class="lg:col-span-5">
+            <div class="rounded border border-outline-subtle bg-background p-sm">
+              <svg viewBox="0 24 460 232" class="w-full h-auto block" role="img" aria-label="Static quantum circuit diagram with three qubits initialized to |0⟩, Hadamard (H) gates, CNOT entanglement gates, and measurement icons.">
+                <defs>
+                  <pattern id="hero-dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1" fill="#161C26"></circle>
+                  </pattern>
+                </defs>
+                <!-- Pure black background + faint dot grid -->
+                <rect x="0" y="24" width="460" height="232" fill="#000000"></rect>
+                <rect x="0" y="24" width="460" height="232" fill="url(#hero-dot-grid)"></rect>
+
+                <!-- Qubit Wire Labels -->
+                <text x="20" y="69" fill="#C9D2E0" font-family="Manrope, sans-serif" font-size="14" font-weight="600">|0⟩</text>
+                <text x="20" y="145" fill="#C9D2E0" font-family="Manrope, sans-serif" font-size="14" font-weight="600">|0⟩</text>
+                <text x="20" y="221" fill="#C9D2E0" font-family="Manrope, sans-serif" font-size="14" font-weight="600">|0⟩</text>
+
+                <!-- Horizontal Qubit Wires -->
+                <line x1="56" y1="64" x2="432" y2="64" stroke="#1060CE" stroke-width="1.5"></line>
+                <line x1="56" y1="140" x2="432" y2="140" stroke="#1060CE" stroke-width="1.5"></line>
+                <line x1="56" y1="216" x2="432" y2="216" stroke="#1060CE" stroke-width="1.5"></line>
+
+                <!-- Column 1: Hadamard (H) Gates -->
+                <rect x="96" y="44" width="40" height="40" rx="6" fill="#050A14" stroke="#1060CE" stroke-width="1.5"></rect>
+                <text x="116" y="70" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="16" font-weight="800">H</text>
+
+                <rect x="96" y="196" width="40" height="40" rx="6" fill="#050A14" stroke="#1060CE" stroke-width="1.5"></rect>
+                <text x="116" y="222" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="16" font-weight="800">H</text>
+
+                <!-- Column 2: CNOT Gate (q0 control -> q1 target) -->
+                <line x1="196" y1="64" x2="196" y2="154" stroke="#2391FE" stroke-width="1.5"></line>
+                <circle cx="196" cy="64" r="6" fill="#2391FE"></circle>
+                <circle cx="196" cy="140" r="14" fill="#050A14" stroke="#2391FE" stroke-width="1.5"></circle>
+                <line x1="186" y1="140" x2="206" y2="140" stroke="#2391FE" stroke-width="1.5"></line>
+                <line x1="196" y1="130" x2="196" y2="150" stroke="#2391FE" stroke-width="1.5"></line>
+
+                <!-- Column 3: CNOT Gate (q1 control -> q2 target) -->
+                <line x1="276" y1="140" x2="276" y2="230" stroke="#2391FE" stroke-width="1.5"></line>
+                <circle cx="276" cy="140" r="6" fill="#2391FE"></circle>
+                <circle cx="276" cy="216" r="14" fill="#050A14" stroke="#2391FE" stroke-width="1.5"></circle>
+                <line x1="266" y1="216" x2="286" y2="216" stroke="#2391FE" stroke-width="1.5"></line>
+                <line x1="276" y1="206" x2="276" y2="226" stroke="#2391FE" stroke-width="1.5"></line>
+
+                <!-- Column 4: Measurement Icons -->
+                <!-- q0 Measurement -->
+                <rect x="356" y="44" width="40" height="40" rx="6" fill="#050A14" stroke="#0F56C0" stroke-width="1.5"></rect>
+                <path d="M 366 72 A 10 10 0 0 1 386 72" fill="none" stroke="#FFFFFF" stroke-width="1.5"></path>
+                <line x1="376" y1="72" x2="384" y2="57" stroke="#2391FE" stroke-width="1.5"></line>
+
+                <!-- q1 Measurement -->
+                <rect x="356" y="120" width="40" height="40" rx="6" fill="#050A14" stroke="#0F56C0" stroke-width="1.5"></rect>
+                <path d="M 366 148 A 10 10 0 0 1 386 148" fill="none" stroke="#FFFFFF" stroke-width="1.5"></path>
+                <line x1="376" y1="148" x2="384" y2="133" stroke="#2391FE" stroke-width="1.5"></line>
+
+                <!-- q2 Measurement -->
+                <rect x="356" y="196" width="40" height="40" rx="6" fill="#050A14" stroke="#0F56C0" stroke-width="1.5"></rect>
+                <path d="M 366 224 A 10 10 0 0 1 386 224" fill="none" stroke="#FFFFFF" stroke-width="1.5"></path>
+                <line x1="376" y1="224" x2="384" y2="209" stroke="#2391FE" stroke-width="1.5"></line>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Welcome & 3-Step Learning Path Section -->
+      <section id="about" class="bg-background border-b border-outline-subtle">
+        <div class="max-w-[1200px] mx-auto px-lg py-lg md:py-xl lg:py-2xl grid grid-cols-1 lg:grid-cols-12 gap-lg lg:gap-xl items-center">
+          <!-- Left: Welcome Copy -->
+          <div class="lg:col-span-6 flex flex-col gap-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Welcome to Beyond Bits
+            </h2>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-md">
+              Welcome to Beyond Bits (BNB), the Quantum Computing Club of Rajalakshmi Engineering College. We&#39;re a student-led community where you can explore questions like these through discussion, hands-on experiments, and collaborative projects.
+            </p>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-md">
+              Whether you&#39;re hearing about qubits for the first time or already building quantum circuits, there&#39;s room to ask questions, test ideas, and share what you learn.
+            </p>
+          </div>
+
+          <!-- Right: 3-Step Learning Path -->
+          <div class="lg:col-span-6 flex flex-col gap-sm md:gap-[12px]">
+            <!-- Step 01 -->
+            <!-- COMPONENT: card-outlined -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex flex-col gap-xs p-md rounded bg-surface border border-outline">
+              <header class="flex items-center gap-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-sm py-xs rounded-sm bg-secondary text-on-secondary tabular-nums">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">01</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">Basics</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Start with the basics of qubits, superposition, and entanglement.
+                </p>
+              </div>
+            </article>
+
+            <!-- Step 02 -->
+            <!-- COMPONENT: card-outlined -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex flex-col gap-xs p-md rounded bg-surface border border-outline">
+              <header class="flex items-center gap-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-sm py-xs rounded-sm bg-secondary text-on-secondary tabular-nums">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">02</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">Circuits</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Then build simple circuits, run them on simulators, and compare what you predicted with what you observed.
+                </p>
+              </div>
+            </article>
+
+            <!-- Step 03 -->
+            <!-- COMPONENT: card-outlined -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex flex-col gap-xs p-md rounded bg-surface border border-outline">
+              <header class="flex items-center gap-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center px-sm py-xs rounded-sm bg-secondary text-on-secondary tabular-nums">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">03</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">Algorithms &amp; research</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  As you build confidence, you can explore quantum algorithms and take on research-oriented projects with fellow students.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Explore the Club Section -->
+      <section class="bg-background">
+        <div class="max-w-[1200px] mx-auto px-lg py-lg md:py-xl lg:py-2xl flex flex-col gap-md">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Explore the club
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-md">
+            <!-- Card 1: About Us -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#about" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-start gap-sm min-h-[44px] h-full p-md md:p-[20px] rounded bg-surface border border-outline hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <header class="flex items-center justify-between gap-md">
+                <h3 class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">About Us</h3>
+                <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">arrow_forward</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  We founded BNB to give students a place to learn quantum computing together, get guidance as they explore it, and work on projects that put theory into practice.
+                </p>
+              </div>
+            </a>
+
+            <!-- Card 2: Vision & Mission -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#vision-mission" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-start gap-sm min-h-[44px] h-full p-md md:p-[20px] rounded bg-surface border border-outline hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <header class="flex items-center justify-between gap-md">
+                <h3 class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">Vision &amp; Mission</h3>
+                <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">arrow_forward</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  To build an active, inclusive and innovation-driven student community that develops Quantum Computing competence, creative problem-solving, teamwork and readiness for future academic and career opportunities.
+                </p>
+              </div>
+            </a>
+
+            <!-- Card 3: Team -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="#team" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-start gap-sm min-h-[44px] h-full p-md md:p-[20px] rounded bg-surface border border-outline hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <header class="flex items-center justify-between gap-md">
+                <h3 class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">Team</h3>
+                <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">arrow_forward</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Meet the Faculty Coordinators who guide the club and the Student Team who run it.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-background border-t border-outline-subtle">
+      <div class="max-w-[1200px] mx-auto px-lg py-lg flex flex-col gap-sm">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtM1wrDDohXh6HmfuDEJ9dNiejG84tXXyULCeHavnIF6VUHkgYo3i7HLP1RphsrE-W2BXJxIL6F3KUd7OqFWfZqaX6hh4l0UVVZOKz1oAaDj2h--hhJ0WtnNepNBEzBz6GFVJ5BxMF7eRCa1jB4x1X_ORFcGu3Yibi2IzWZfkAGtlUUpOxKpAEk8U-iahoFSLaMbrNXH9soM6zaCDlyMBJy0koOa1DWGiPnwUOOv_U3cMTXmh9UdBKA7k" alt="Beyond Bits (BNB) — Shape What&#39;s Next logo" class="h-[56px] w-auto object-contain shrink-0 self-start">
+            <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">
+              The Quantum Computing Club of Rajalakshmi Engineering College
+            </p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-xs md:gap-sm">
+            <a href="#top" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-body-sm" data-design-text-token="body-sm">Home</span>
+            </a>
+            <a href="#about" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-body-sm" data-design-text-token="body-sm">About</span>
+            </a>
+            <a href="#vision-mission" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-body-sm" data-design-text-token="body-sm">Vision &amp; Mission</span>
+            </a>
+            <a href="#team" class="inline-flex items-center min-h-[44px] px-md text-on-surface hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-body-sm" data-design-text-token="body-sm">Team</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="pt-sm border-t border-outline-subtle">
+          <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">
+            © 2026 Beyond Bits
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>
