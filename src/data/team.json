@@ -1,0 +1,86 @@
+{
+  "faculty": [
+    {
+      "id": "faculty-1",
+      "name": "[FACULTY NAME]",
+      "designation": "[DESIGNATION]",
+      "department": "[DEPARTMENT]",
+      "message": "“[Short message from the faculty coordinator — 2–3 lines]”",
+      "photo": null
+    },
+    {
+      "id": "faculty-2",
+      "name": "[FACULTY NAME]",
+      "designation": "[DESIGNATION]",
+      "department": "[DEPARTMENT]",
+      "message": "“[Short message from the faculty coordinator — 2–3 lines]”",
+      "photo": null
+    }
+  ],
+  "students": [
+    {
+      "id": "student-1",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-2",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-3",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-4",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-5",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-6",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-7",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    },
+    {
+      "id": "student-8",
+      "name": "[STUDENT NAME]",
+      "role": "[ROLE]",
+      "department": "[DEPARTMENT]",
+      "year": "[YEAR]",
+      "photo": null
+    }
+  ]
+}
